@@ -9,7 +9,7 @@ from statistics import mode
 def load_artifacts():
     rf_model = joblib.load('random_forest_model.joblib')
     svm_model = joblib.load('svm_model.joblib')
-    nb_model = joblib.load('naive_bayes_model.joblib')
+    nb_model = joblib.load('naive_bayes.joblib')
     encoder = joblib.load('label_encoder.joblib')
     symptoms = joblib.load('symptoms_list.joblib')
     return rf_model, svm_model, nb_model, encoder, symptoms
